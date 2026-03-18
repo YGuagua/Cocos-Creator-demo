@@ -1,0 +1,32 @@
+[33m94f1a34[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m feat: initial project import
+[33me97eb12[m init commit
+[33m89e37bd[m native没提交成功
+[33m92b303b[m deploy
+[33mf76c3e4[m 完成了，有问题在改
+[33m91d24d7[m 基本ok了
+[33mea5c914[m 'player空中死完成
+[33m1d7c80a[m burst完成
+[33mdfe08e3[m 铁骷髅完成
+[33md9a13c9[m 完成木门渲染和开门逻辑
+[33mc85b5ab[m 敌人死亡动画
+[33m3b9239c[m 玩家攻击逻辑
+[33m1048f9d[m 玩家死亡ok
+[33m897a28a[m 修复spriteframe顺序问题
+[33mbf0d651[m 合并精灵图
+[33mf78b690[m 纯代码话
+[33m7d4ac5a[m 完成敌人朝向
+[33m4aa38aa[m just保存骷髅面向
+[33m97f9b3c[m 修复左转右转的trigger bug
+[33mb615e93[m 提取entitymanager基类
+[33m558c39d[m 木骷髅 woodenskeleton idle完成
+[33m8a71b0c[m blockturnright完成
+[33m88ab707[m blockturnleft完成
+[33m328d69a[m block right 完成
+[33m033a80c[m block left完成
+[33m748ccf6[m 完成blockback状态
+[33mb41aa12[m blockfront状态完成
+[33m1c0fa05[m 完成willbloc墙壁碰撞检测
+[33m6d43c44[m turn right 完成
+[33mf0b62c0[m player状态机idle turnleft基本完成
+[33mb385310[m player idle state and move finish
+[33m8c9d185[m init commit
